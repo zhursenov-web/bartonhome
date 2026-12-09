@@ -411,6 +411,11 @@ html.menu-open .drop-list { display: none; }
 .service-list section:last-child { border-bottom: 1px solid rgb(236 231 221 / 16%); }
 .service-list p { max-width: 38rem; color: var(--mist); font-weight: 300; }
 .service-price { color: var(--brass); white-space: nowrap; }
+.service-body ul { max-width: 38rem; margin-top: 1rem; padding-left: 1.1rem; color: var(--mist); font-weight: 300; }
+.service-body li + li { margin-top: .35rem; }
+.page-copy ul { padding-left: 1.1rem; }
+.page-copy li + li { margin-top: .5rem; }
+.page-copy + .service-list { padding-top: 0; }
 .service-list + .page-copy { padding-top: 0; }
 .sitemap { padding-left: 1.25rem; }
 .sitemap a { text-decoration: underline; text-decoration-color: rgb(236 231 221 / 30%); text-underline-offset: .25em; }
