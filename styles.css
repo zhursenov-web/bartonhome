@@ -416,6 +416,8 @@ html.menu-open .drop-list { display: none; }
 .page-copy ul { padding-left: 1.1rem; }
 .page-copy li + li { margin-top: .5rem; }
 .page-copy + .service-list { padding-top: 0; }
+.supplier-link { text-decoration: underline; text-decoration-color: currentColor; text-decoration-thickness: 1px; text-underline-offset: .25em; transition: opacity .2s; }
+.supplier-link:hover { opacity: .7; }
 .service-list + .page-copy { padding-top: 0; }
 .sitemap { padding-left: 1.25rem; }
 .sitemap a { text-decoration: underline; text-decoration-color: rgb(236 231 221 / 30%); text-underline-offset: .25em; }
