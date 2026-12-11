@@ -416,8 +416,24 @@ html.menu-open .drop-list { display: none; }
 .page-copy ul { padding-left: 1.1rem; }
 .page-copy li + li { margin-top: .5rem; }
 .page-copy + .service-list { padding-top: 0; }
-.supplier-link { text-decoration: underline; text-decoration-color: currentColor; text-decoration-thickness: 1px; text-underline-offset: .25em; transition: opacity .2s; }
-.supplier-link:hover { opacity: .7; }
+.supplier-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  margin: 0; padding: 0 var(--gutter) clamp(3rem, 6vw, 5rem); list-style: none;
+  border-top: 1px solid rgb(23 32 28 / 14%);
+}
+.supplier-grid li { border-bottom: 1px solid rgb(23 32 28 / 14%); }
+.supplier { display: flex; flex-direction: column; gap: 1.1rem; height: 100%; padding: 2.2rem 1.4rem 1.8rem; }
+.supplier-logo { display: flex; align-items: center; justify-content: center; height: 5.5rem; }
+.supplier-logo img { display: block; width: 72%; height: 4.2rem; object-fit: contain; filter: brightness(0); opacity: .82; transition: opacity .3s, filter .3s; }
+.supplier-logo img[src$=".png"] { width: auto; height: auto; max-width: 72%; max-height: 4.2rem; }
+.supplier-name { font-family: 'Forum', serif; font-size: 1.55rem; line-height: 1.15; text-align: center; letter-spacing: .02em; }
+.supplier-desc { color: var(--mist); font-weight: 300; font-size: .95rem; text-align: center; }
+.supplier-url { margin-top: auto; color: #876d40; font-size: .85rem; text-align: center; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; overflow-wrap: anywhere; }
+.supplier:hover .supplier-logo img { filter: none; opacity: 1; }
+.supplier:hover .supplier-name { color: #876d40; }
+@media (min-width: 48rem) {
+  .supplier-grid li { border-right: 1px solid rgb(23 32 28 / 14%); }
+}
 .service-list + .page-copy { padding-top: 0; }
 .sitemap { padding-left: 1.25rem; }
 .sitemap a { text-decoration: underline; text-decoration-color: rgb(236 231 221 / 30%); text-underline-offset: .25em; }
