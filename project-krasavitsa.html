@@ -38,6 +38,24 @@
   <p data-statement>Природная архитектура и благородство классических интерьеров</p>
   <div class="lead-text" data-rise-group><p>Масштаб пространства и неразрывная связь с окружающей природой. Массивные брёвна большого диаметра с выразительной природной фактурой формируют индивидуальный характер резиденции, подчёркивая её основательность и самобытность.</p><p>Панорамное остекление, второй свет и открытые виды на водную гладь наполняют интерьер естественным освещением, визуально стирая границы между внутренним пространством и пейзажем.</p><p>В оформлении дома органично сочетаются традиции деревянного зодчества, благородная классика и современные технические решения. Глубокие оттенки древесины, декоративная резьба, выразительные каменные поверхности, кожаная мебель и сложные световые сценарии создают многогранный, эстетически насыщенный интерьер.</p></div>
 </section>
+<section class="walk" aria-label="Прогулка по дому" data-walk>
+  <div class="walk-stage">
+    <video class="walk-video" muted playsinline loop preload="none" poster="assets/walk/krasavitsa-poster.jpg" aria-label="Камера проходит по комнатам: холл, гостиная, кухня, кабинет">
+      <source src="assets/walk/krasavitsa-mobile.mp4" type="video/mp4" media="(max-width: 45rem)">
+      <source src="assets/walk/krasavitsa.mp4" type="video/mp4">
+    </video>
+    <div class="walk-ui">
+      <div class="walk-head"><p class="walk-title">Прогулка по дому</p><button class="round walk-toggle" type="button" aria-label="Запустить видео"><span aria-hidden="true"></span></button></div>
+      <ol class="walk-rooms">
+        <li><button type="button" data-t="0">Холл</button></li>
+        <li><button type="button" data-t="6.8">Гостиная</button></li>
+        <li><button type="button" data-t="20.4">Кухня</button></li>
+        <li><button type="button" data-t="30.6">Кабинет</button></li>
+      </ol>
+      <div class="walk-progress" aria-hidden="true"><i></i></div>
+    </div>
+  </div>
+</section>
 <div class="rooms">
 <section class="room" aria-labelledby="room-1">
   <div class="room-head">
@@ -161,5 +179,6 @@
 <script src="assets/vendor/lenis.min.js"></script>
 <script src="assets/site.js?v=f82b0617"></script>
 <script src="assets/gallery.js"></script>
+<script src="assets/walk.js"></script>
 </body>
 </html>

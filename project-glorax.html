@@ -38,6 +38,26 @@
   <p data-statement>Цветовая палитра построена на благородных кремовых, серо-бежевых и глубоких винных оттенках.</p>
   <div class="lead-text" data-rise-group><p>Выразительные поверхности с рисунком мрамора, древесные фактуры, матовая латунь, мягкие стеновые панели и тактильный текстиль формируют многогранный интерьер, в котором роскошь раскрывается через материалы, пропорции и внимание к деталям.</p></div>
 </section>
+<section class="walk" aria-label="Прогулка по квартире" data-walk>
+  <div class="walk-stage">
+    <video class="walk-video" muted playsinline loop preload="none" poster="assets/walk/glorax-poster.jpg" aria-label="Камера проходит по комнатам: прихожая, кухня-гостиная, ванная, детская, мастер-санузел, постирочная">
+      <source src="assets/walk/glorax-mobile.mp4" type="video/mp4" media="(max-width: 45rem)">
+      <source src="assets/walk/glorax.mp4" type="video/mp4">
+    </video>
+    <div class="walk-ui">
+      <div class="walk-head"><p class="walk-title">Прогулка по квартире</p><button class="round walk-toggle" type="button" aria-label="Запустить видео"><span aria-hidden="true"></span></button></div>
+      <ol class="walk-rooms">
+        <li><button type="button" data-t="0">Прихожая</button></li>
+        <li><button type="button" data-t="3.4">Кухня-гостиная</button></li>
+        <li><button type="button" data-t="13.6">Ванная</button></li>
+        <li><button type="button" data-t="17">Детская</button></li>
+        <li><button type="button" data-t="27.2">Мастер-санузел</button></li>
+        <li><button type="button" data-t="30.6">Постирочная</button></li>
+      </ol>
+      <div class="walk-progress" aria-hidden="true"><i></i></div>
+    </div>
+  </div>
+</section>
 <div class="rooms">
 <section class="room" aria-labelledby="room-1">
   <div class="room-head">
@@ -177,5 +197,6 @@
 <script src="assets/vendor/lenis.min.js"></script>
 <script src="assets/site.js?v=f82b0617"></script>
 <script src="assets/gallery.js"></script>
+<script src="assets/walk.js"></script>
 </body>
 </html>

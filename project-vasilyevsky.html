@@ -38,6 +38,29 @@
   <p data-statement>Двухуровневая квартира в ЖК «Две эпохи»</p>
   <div class="lead-text" data-rise-group><p>Интерьер двухуровневой квартиры построен на гармоничном сочетании современной классики, эстетики ар-деко и передовых технологий. Благородная палитра, выразительные каменные фактуры, зеркальные поверхности, индивидуальные мебельные решения и многоуровневое освещение формируют единое архитектурное пространство.</p></div>
 </section>
+<section class="walk" aria-label="Прогулка по квартире" data-walk>
+  <div class="walk-stage">
+    <video class="walk-video" muted playsinline loop preload="none" poster="assets/walk/vasilyevsky-poster.jpg" aria-label="Камера проходит по комнатам: прихожая, гостевой санузел, кухня-гостиная, кабинет, детская, гостевая спальня, мастер-спальня, гардеробная, мастер-ванная">
+      <source src="assets/walk/vasilyevsky-mobile.mp4" type="video/mp4" media="(max-width: 45rem)">
+      <source src="assets/walk/vasilyevsky.mp4" type="video/mp4">
+    </video>
+    <div class="walk-ui">
+      <div class="walk-head"><p class="walk-title">Прогулка по квартире</p><button class="round walk-toggle" type="button" aria-label="Запустить видео"><span aria-hidden="true"></span></button></div>
+      <ol class="walk-rooms">
+        <li><button type="button" data-t="0">Прихожая</button></li>
+        <li><button type="button" data-t="3.4">Гостевой санузел</button></li>
+        <li><button type="button" data-t="6.8">Кухня-гостиная</button></li>
+        <li><button type="button" data-t="20.4">Кабинет</button></li>
+        <li><button type="button" data-t="27.2">Детская</button></li>
+        <li><button type="button" data-t="34">Гостевая спальня</button></li>
+        <li><button type="button" data-t="37.4">Мастер-спальня</button></li>
+        <li><button type="button" data-t="44.2">Гардеробная</button></li>
+        <li><button type="button" data-t="47.6">Мастер-ванная</button></li>
+      </ol>
+      <div class="walk-progress" aria-hidden="true"><i></i></div>
+    </div>
+  </div>
+</section>
 <div class="rooms">
 <section class="room" aria-labelledby="room-1">
   <div class="room-head">
@@ -53,9 +76,6 @@
       <a class="frame" href="assets/photos/vasilyevsky/01-l.jpg" style="--ar:0.6667" data-reveal><img src="assets/photos/vasilyevsky/01-l.jpg" srcset="assets/photos/vasilyevsky/01-m.jpg 853w, assets/photos/vasilyevsky/01-l.jpg 1600w" sizes="(max-width: 45rem) 100vw, 31vw" alt="Прихожая" width="1600" height="2400" loading="lazy" decoding="async" data-parallax="5"></a>
       <a class="frame" href="assets/photos/vasilyevsky/02-l.jpg" style="--ar:0.6667" data-reveal><img src="assets/photos/vasilyevsky/02-l.jpg" srcset="assets/photos/vasilyevsky/02-m.jpg 853w, assets/photos/vasilyevsky/02-l.jpg 1600w" sizes="(max-width: 45rem) 100vw, 31vw" alt="Зеркальное панно с рисунком гор и контурной подсветкой" width="1600" height="2400" loading="lazy" decoding="async" data-parallax="5"></a>
       <a class="frame" href="assets/photos/vasilyevsky/03-l.jpg" style="--ar:0.6667" data-reveal><img src="assets/photos/vasilyevsky/03-l.jpg" srcset="assets/photos/vasilyevsky/03-m.jpg 853w, assets/photos/vasilyevsky/03-l.jpg 1600w" sizes="(max-width: 45rem) 100vw, 31vw" alt="Прихожая" width="1600" height="2400" loading="lazy" decoding="async" data-parallax="5"></a>
-    </div>
-    <div class="room-row" style="--sum:0.667">
-      <a class="frame" href="assets/photos/vasilyevsky/04-l.jpg" style="--ar:0.6667" data-reveal><img src="assets/photos/vasilyevsky/04-l.jpg" srcset="assets/photos/vasilyevsky/04-m.jpg 853w, assets/photos/vasilyevsky/04-l.jpg 1600w" sizes="(max-width: 45rem) 100vw, 92vw" alt="Прихожая" width="1600" height="2400" loading="lazy" decoding="async" data-parallax="5"></a>
     </div>
   </div>
 </section>
@@ -122,9 +142,10 @@
       <a class="frame" href="assets/photos/vasilyevsky/14-l.jpg" style="--ar:1.5000" data-reveal><img src="assets/photos/vasilyevsky/14-l.jpg" srcset="assets/photos/vasilyevsky/14-m.jpg 1280w, assets/photos/vasilyevsky/14-l.jpg 2400w" sizes="(max-width: 45rem) 100vw, 64vw" alt="Кабинет" width="2400" height="1600" loading="lazy" decoding="async" data-parallax="5"></a>
       <a class="frame" href="assets/photos/vasilyevsky/15-l.jpg" style="--ar:0.6667" data-reveal><img src="assets/photos/vasilyevsky/15-l.jpg" srcset="assets/photos/vasilyevsky/15-m.jpg 853w, assets/photos/vasilyevsky/15-l.jpg 1600w" sizes="(max-width: 45rem) 100vw, 28vw" alt="Кабинет" width="1600" height="2400" loading="lazy" decoding="async" data-parallax="5"></a>
     </div>
-    <div class="room-row" style="--sum:1.333">
-      <a class="frame" href="assets/photos/vasilyevsky/16-l.jpg" style="--ar:0.6667" data-reveal><img src="assets/photos/vasilyevsky/16-l.jpg" srcset="assets/photos/vasilyevsky/16-m.jpg 853w, assets/photos/vasilyevsky/16-l.jpg 1600w" sizes="(max-width: 45rem) 100vw, 46vw" alt="Кабинет" width="1600" height="2400" loading="lazy" decoding="async" data-parallax="5"></a>
-      <a class="frame" href="assets/photos/vasilyevsky/17-l.jpg" style="--ar:0.6667" data-reveal><img src="assets/photos/vasilyevsky/17-l.jpg" srcset="assets/photos/vasilyevsky/17-m.jpg 853w, assets/photos/vasilyevsky/17-l.jpg 1600w" sizes="(max-width: 45rem) 100vw, 46vw" alt="Вход в гардеробную кабинета" width="1600" height="2400" loading="lazy" decoding="async" data-parallax="5"></a>
+    <div class="room-row" style="--sum:2.833">
+      <a class="frame" href="assets/photos/vasilyevsky/16-l.jpg" style="--ar:0.6667" data-reveal><img src="assets/photos/vasilyevsky/16-l.jpg" srcset="assets/photos/vasilyevsky/16-m.jpg 853w, assets/photos/vasilyevsky/16-l.jpg 1600w" sizes="(max-width: 45rem) 100vw, 25vw" alt="Кабинет" width="1600" height="2400" loading="lazy" decoding="async" data-parallax="5"></a>
+      <a class="frame" href="assets/photos/vasilyevsky/17-l.jpg" style="--ar:0.6667" data-reveal><img src="assets/photos/vasilyevsky/17-l.jpg" srcset="assets/photos/vasilyevsky/17-m.jpg 853w, assets/photos/vasilyevsky/17-l.jpg 1600w" sizes="(max-width: 45rem) 100vw, 25vw" alt="Вход в гардеробную кабинета" width="1600" height="2400" loading="lazy" decoding="async" data-parallax="5"></a>
+      <a class="frame" href="assets/photos/vasilyevsky/37-l.jpg" style="--ar:1.5000" data-reveal><img src="assets/photos/vasilyevsky/37-l.jpg" srcset="assets/photos/vasilyevsky/37-m.jpg 1280w, assets/photos/vasilyevsky/37-l.jpg 2400w" sizes="(max-width: 45rem) 100vw, 49vw" alt="Кабинет: скрытые двери, стеллаж с подсветкой и кольцевой светильник" width="2400" height="1600" loading="lazy" decoding="async" data-parallax="5"></a>
     </div>
   </div>
 </section>
@@ -246,5 +267,6 @@
 <script src="assets/vendor/lenis.min.js"></script>
 <script src="assets/site.js?v=f82b0617"></script>
 <script src="assets/gallery.js"></script>
+<script src="assets/walk.js"></script>
 </body>
 </html>

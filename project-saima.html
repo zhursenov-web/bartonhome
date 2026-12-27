@@ -37,6 +37,24 @@
 <section class="project-lead" aria-label="О проекте">
   <p data-statement>Бревенчатый дом у воды. Второй свет, камин из природного камня и окна на лес и озеро.</p>
 </section>
+<section class="walk" aria-label="Прогулка по дому" data-walk>
+  <div class="walk-stage">
+    <video class="walk-video" muted playsinline loop preload="none" poster="assets/walk/saima-poster.jpg" aria-label="Камера проходит по комнатам: холл, гостиная, столовая, ванная комната">
+      <source src="assets/walk/saima-mobile.mp4" type="video/mp4" media="(max-width: 45rem)">
+      <source src="assets/walk/saima.mp4" type="video/mp4">
+    </video>
+    <div class="walk-ui">
+      <div class="walk-head"><p class="walk-title">Прогулка по дому</p><button class="round walk-toggle" type="button" aria-label="Запустить видео"><span aria-hidden="true"></span></button></div>
+      <ol class="walk-rooms">
+        <li><button type="button" data-t="0">Холл</button></li>
+        <li><button type="button" data-t="6.8">Гостиная</button></li>
+        <li><button type="button" data-t="20.4">Столовая</button></li>
+        <li><button type="button" data-t="23.8">Ванная комната</button></li>
+      </ol>
+      <div class="walk-progress" aria-hidden="true"><i></i></div>
+    </div>
+  </div>
+</section>
 <div class="rooms">
 <section class="room" aria-labelledby="room-1">
   <div class="room-head">
@@ -139,5 +157,6 @@
 <script src="assets/vendor/lenis.min.js"></script>
 <script src="assets/site.js?v=f82b0617"></script>
 <script src="assets/gallery.js"></script>
+<script src="assets/walk.js"></script>
 </body>
 </html>

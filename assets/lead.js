@@ -1,4 +1,4 @@
-/* Contact page: "Связаться со мной" dialog. */
+/* Contact page: "Связаться с нами" dialog. */
 (function () {
   var dlg = document.querySelector('[data-lead]'), open = document.querySelector('[data-lead-open]');
   if (!dlg || !open) return;

@@ -37,6 +37,27 @@
 <section class="project-lead" aria-label="О проекте">
   <p data-statement>Бассейн под звёздным потолком, русская парная и бильярдная. Окна в пол открывают лес из каждой комнаты.</p>
 </section>
+<section class="walk" aria-label="Прогулка по дому" data-walk>
+  <div class="walk-stage">
+    <video class="walk-video" muted playsinline loop preload="none" poster="assets/walk/spa-poster.jpg" aria-label="Камера проходит по комнатам: прихожая, холл, столовая, гостиная, зона бассейна, сауна, бильярдная">
+      <source src="assets/walk/spa-mobile.mp4" type="video/mp4" media="(max-width: 45rem)">
+      <source src="assets/walk/spa.mp4" type="video/mp4">
+    </video>
+    <div class="walk-ui">
+      <div class="walk-head"><p class="walk-title">Прогулка по дому</p><button class="round walk-toggle" type="button" aria-label="Запустить видео"><span aria-hidden="true"></span></button></div>
+      <ol class="walk-rooms">
+        <li><button type="button" data-t="0">Прихожая</button></li>
+        <li><button type="button" data-t="3.4">Холл</button></li>
+        <li><button type="button" data-t="10.2">Столовая</button></li>
+        <li><button type="button" data-t="17">Гостиная</button></li>
+        <li><button type="button" data-t="23.8">Зона бассейна</button></li>
+        <li><button type="button" data-t="34">Сауна</button></li>
+        <li><button type="button" data-t="40.8">Бильярдная</button></li>
+      </ol>
+      <div class="walk-progress" aria-hidden="true"><i></i></div>
+    </div>
+  </div>
+</section>
 <div class="rooms">
 <section class="room" aria-labelledby="room-1">
   <div class="room-head">
@@ -185,16 +206,6 @@
     </div>
   </div>
 </section>
-<section class="room" aria-labelledby="room-8">
-  <div class="room-head">
-    <div><p class="room-num">08</p><h2 id="room-8" data-split>Дом снаружи</h2></div>
-  </div>
-  <div class="room-photos" data-photos>
-    <div class="room-row" style="--sum:1.413">
-      <a class="frame" href="assets/photos/spa/21-l.jpg" style="--ar:1.4133" data-reveal><img src="assets/photos/spa/21-l.jpg" srcset="assets/photos/spa/21-m.jpg 1280w, assets/photos/spa/21-l.jpg 1491w" sizes="(max-width: 45rem) 100vw, 92vw" alt="Дом снаружи" width="1491" height="1055" loading="lazy" decoding="async" data-parallax="5"></a>
-    </div>
-  </div>
-</section>
 </div>
 <a class="next-project" href="project-toksovo.html">
   <div class="frame"><img src="assets/photos/toksovo/07-l.jpg" srcset="assets/photos/toksovo/07-m.jpg 1280w, assets/photos/toksovo/07-l.jpg 2400w" sizes="100vw" alt="" width="2400" height="1600" loading="lazy" data-parallax="12"></div>
@@ -220,5 +231,6 @@
 <script src="assets/vendor/lenis.min.js"></script>
 <script src="assets/site.js?v=f82b0617"></script>
 <script src="assets/gallery.js"></script>
+<script src="assets/walk.js"></script>
 </body>
 </html>
