@@ -575,8 +575,8 @@ body.theme-light { background: #f6f4ef; color: var(--ink); }
 .theme-light:not(.photo-top) .site-header:not([data-tone]) { --hdr-bg: #fff; --hdr-fg: #000; --hdr-line: rgb(0 0 0 / 8%); }
 html.menu-open body .site-header { color: var(--bone); background: transparent; border-color: transparent; }
 
-body.theme-green { background: #16231d; }
-.theme-green .frame { background: #1f3028; }
+body.theme-green { background: #242628; }
+.theme-green .frame { background: #303336; }
 .theme-green .service-list section { border-color: rgb(236 231 221 / 14%); }
 .intro-film { position: absolute; max-width: none; will-change: transform; }
 .intro-source { position: absolute; left: 0; top: 0; width: 2px; height: 2px; opacity: .01; }
