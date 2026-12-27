@@ -763,8 +763,14 @@ html.lb-lock, html.lb-lock body { overflow: hidden; }
 .contact-list a { text-decoration: none; }
 .contact .button, .lead .button { background: none; cursor: pointer; }
 .contact-map { max-width: 26rem; justify-self: end; }
-.contact-map img { width: 100%; height: auto; }
-.contact-map figcaption { margin-top: .7rem; color: var(--stone); font-size: .9rem; }
+/* the map dissolves into the page: all four edges fade out, greys are toned down to the graphite */
+.contact-map img {
+  width: 100%; height: auto; filter: brightness(.82);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 24%, #000 76%, transparent), linear-gradient(transparent, #000 16%, #000 80%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 24%, #000 76%, transparent), linear-gradient(transparent, #000 16%, #000 80%, transparent);
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+}
+.contact-map figcaption { margin-top: .2rem; text-align: center; color: var(--stone); font-size: .9rem; }
 .lead { width: min(32rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow: auto; padding: clamp(1.5rem, 4vw, 2.75rem); border: 1px solid rgb(236 231 221 / 18%); background: var(--night); color: var(--bone); }
 .lead::backdrop { background: rgb(8 11 10 / 72%); }
 .lead > p { margin-top: .8rem; color: var(--mist); }
