@@ -503,5 +503,7 @@
     // Hash on arrival
     if (location.hash && lenis) setTimeout(function () { lenis.scrollTo(location.hash, { offset: -60, immediate: true }); ScrollTrigger.refresh(); }, 60);
     window.addEventListener('load', function () { ScrollTrigger.refresh(); });
+    // an opened service step changes the page height
+    document.addEventListener('toggle', function (e) { if (e.target.tagName === 'DETAILS') ScrollTrigger.refresh(); }, true);
   });
 })();

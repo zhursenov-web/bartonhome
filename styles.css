@@ -694,3 +694,105 @@ html.lb-lock, html.lb-lock body { overflow: hidden; }
   .room-row { flex-direction: column; max-width: none; }
   .room-row > .frame { flex: none; width: 100%; }
 }
+
+/* ---------- Project intro text from the owner's description ---------- */
+.lead-text { display: grid; gap: 1rem; max-width: 64ch; margin-top: clamp(2rem, 5vh, 3.5rem); }
+.project-lead .lead-text p { max-width: none; font: 300 clamp(1rem, 1.1vw, 1.15rem)/1.7 var(--text); color: var(--mist); }
+
+/* ---------- Services (2026-12-27) ---------- */
+.svc-nav { display: flex; flex-wrap: wrap; gap: .8rem 2.4rem; padding: 0 var(--gutter); }
+.svc-nav a { padding-block: .5rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .4em; }
+.svc { padding: clamp(4.5rem, 12vh, 8rem) var(--gutter) 0; scroll-margin-top: 1rem; }
+.svc-steps { border-bottom: 1px solid rgb(23 32 28 / 14%); }
+.svc-steps details { border-top: 1px solid rgb(23 32 28 / 14%); }
+.svc-steps summary { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr) 1.2rem; align-items: center; gap: 1rem; padding: 1.4rem 0; cursor: pointer; list-style: none; }
+.svc-steps summary::-webkit-details-marker { display: none; }
+.svc-n { color: #876d40; font-size: .9rem; }
+.svc-steps h3 { font-size: clamp(1.35rem, 2.1vw, 2rem); line-height: 1.15; }
+.svc-steps summary i { position: relative; width: 1.1rem; height: 1.1rem; }
+.svc-steps summary i::before, .svc-steps summary i::after { position: absolute; top: 50%; left: 0; width: 100%; height: 1px; content: ''; background: currentColor; transition: transform .5s var(--expo); }
+.svc-steps summary i::after { transform: rotate(90deg); }
+.svc-steps details[open] summary i::after { transform: rotate(0); }
+.svc-body { padding: 0 0 2rem 3.5rem; color: var(--mist); font-weight: 300; }
+.svc-body ul { columns: 2; column-gap: 3rem; margin: 0; padding-left: 1.1rem; }
+.svc-body li { break-inside: avoid; margin-bottom: .5rem; }
+.svc-body > p { max-width: 60ch; margin-bottom: 1rem; }
+.svc-body ul + p { margin-top: 1rem; }
+.svc-result { margin-top: clamp(2rem, 5vh, 3.5rem); padding: clamp(1.5rem, 3.5vw, 3.5rem); background: var(--fir); color: var(--bone); }
+.svc-result h3 { font-size: clamp(1.7rem, 2.8vw, 2.7rem); }
+.svc-result ul { columns: 2; column-gap: 3rem; margin: 1.6rem 0; padding-left: 1.1rem; color: rgb(236 231 221 / 78%); font-weight: 300; }
+.svc-result li { break-inside: avoid; margin-bottom: .6rem; }
+.svc-total { max-width: 60ch; font: 400 clamp(1.2rem, 1.6vw, 1.5rem)/1.35 var(--display); }
+.svc + .page-copy { padding-top: clamp(4rem, 10vh, 7rem); }
+
+/* ---------- Prices ---------- */
+.tariff-wrap { padding: 0 var(--gutter); }
+.tariffs { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.tariffs th:first-child { width: 40%; }
+.tariffs th, .tariffs td { padding: 1.1rem 1rem; border-bottom: 1px solid rgb(23 32 28 / 14%); font-weight: 300; text-align: center; vertical-align: middle; }
+.tariffs th:first-child { padding-left: 0; text-align: left; }
+.tariffs thead th { padding-block: 1.6rem; border-bottom-color: rgb(23 32 28 / 45%); vertical-align: bottom; }
+.tariff-corner { color: #6d726b; }
+.tariff-name { display: block; font: 400 clamp(1.35rem, 2.6vw, 2.5rem)/1.1 var(--display); }
+.tariff-price { display: block; margin-top: .5rem; color: #876d40; font-weight: 400; }
+.tariffs td { position: relative; color: var(--mist); }
+.yes { display: inline-block; width: .55rem; height: 1rem; border: solid #876d40; border-width: 0 1.5px 1.5px 0; transform: rotate(42deg) translate(-.1rem, -.1rem); }
+.no { display: inline-block; width: .9rem; height: 1px; background: rgb(23 32 28 / 35%); vertical-align: middle; }
+.tariff-notes { padding-block: 2rem 0; }
+.tariff-notes li { font-size: 1rem; }
+
+/* ---------- Studio ---------- */
+.studio-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+.studio-split .frame { aspect-ratio: 3 / 2; }
+.approach { padding: clamp(3rem, 8vw, 6rem) var(--gutter); }
+.approach h2 { max-width: 20ch; font-size: clamp(2rem, 3.8vw, 3.8rem); }
+.approach ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; margin: clamp(2rem, 5vh, 3.5rem) 0; padding: 0; list-style: none; }
+.approach li { padding-top: 1.4rem; border-top: 1px solid rgb(236 231 221 / 22%); }
+.approach li h3 { margin: .7rem 0; font-size: clamp(1.5rem, 2vw, 2rem); }
+.approach li p:last-child, .advantages td { color: var(--mist); font-weight: 300; }
+.advantages { width: 100%; margin-top: clamp(2rem, 5vh, 3.5rem); border-collapse: collapse; }
+.advantages tbody th, .advantages td { padding: 1.2rem 0; border-top: 1px solid rgb(236 231 221 / 16%); text-align: left; vertical-align: baseline; }
+.advantages tbody th { width: 36%; padding-right: 2rem; font: 400 clamp(1.25rem, 1.8vw, 1.7rem)/1.2 var(--display); }
+
+/* ---------- Contacts ---------- */
+.contact { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; padding: 0 var(--gutter) clamp(4rem, 10vh, 7rem); }
+.contact h2, .lead h2 { font-size: clamp(2rem, 3.8vw, 3.8rem); }
+.contact-list { display: grid; gap: 1.8rem; margin: 2.2rem 0 2.6rem; }
+.contact-list dt { color: var(--brass); font-size: .9rem; }
+.contact-list dd { margin-top: .35rem; font-size: clamp(1.15rem, 1.6vw, 1.45rem); }
+.contact-list a { text-decoration: none; }
+.contact .button, .lead .button { background: none; cursor: pointer; }
+.contact-map { max-width: 26rem; justify-self: end; }
+.contact-map img { width: 100%; height: auto; }
+.contact-map figcaption { margin-top: .7rem; color: var(--stone); font-size: .9rem; }
+.lead { width: min(32rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow: auto; padding: clamp(1.5rem, 4vw, 2.75rem); border: 1px solid rgb(236 231 221 / 18%); background: var(--night); color: var(--bone); }
+.lead::backdrop { background: rgb(8 11 10 / 72%); }
+.lead > p { margin-top: .8rem; color: var(--mist); }
+.lead-close { position: absolute; top: .6rem; right: .8rem; width: 2.75rem; height: 2.75rem; border: 0; background: none; font-size: 1.8rem; line-height: 1; cursor: pointer; }
+.lead form { display: grid; gap: 1.2rem; margin-top: 1.6rem; }
+.lead label { display: grid; gap: .3rem; color: var(--mist); font-size: .9rem; }
+.lead input:not([type="checkbox"]), .lead textarea { width: 100%; padding: .65rem 0; border: 0; border-bottom: 1px solid rgb(236 231 221 / 40%); border-radius: 0; background: none; color: var(--bone); font: 400 1.05rem/1.4 var(--text); resize: vertical; }
+.lead .lead-consent { grid-template-columns: auto 1fr; gap: .7rem; align-items: start; }
+.lead-consent input { margin-top: .3rem; accent-color: var(--brass); }
+.lead-status:empty { display: none; }
+
+@media (max-width: 66rem) { .approach ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 45rem) {
+  .svc-body { padding-left: 0; }
+  .svc-body ul, .svc-result ul { columns: 1; }
+  .studio-split, .contact { grid-template-columns: minmax(0, 1fr); }
+  .contact-map { justify-self: start; }
+  .approach ol { grid-template-columns: minmax(0, 1fr); }
+  .advantages tbody th, .advantages td { display: block; width: auto; }
+  .advantages tbody th { padding-bottom: .3rem; }
+  .advantages td { padding-top: 0; border-top: 0; }
+  /* each service: its name on a full-width line, the three tariffs under it */
+  .tariffs, .tariffs thead, .tariffs tbody { display: block; }
+  .tariffs tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-bottom: 1px solid rgb(23 32 28 / 14%); }
+  .tariffs th, .tariffs td, .tariffs thead th { padding: .3rem .25rem 1rem; border: 0; font-size: .92rem; line-height: 1.3; }
+  .tariffs tbody th:first-child { grid-column: 1 / -1; width: auto; padding: 1rem 0 .4rem; }
+  .tariffs thead th:first-child { display: none; }
+  .tariffs thead { position: sticky; top: 0; z-index: 2; background: #f6f4ef; }
+  .tariffs thead th { padding-top: 1rem; }
+  .tariff-price { font-size: .85rem; }
+}
