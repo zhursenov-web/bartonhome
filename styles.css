@@ -552,7 +552,8 @@ html.menu-open .drop-list { display: none; }
   transition: color .5s var(--expo), background-color .5s var(--expo), border-color .5s var(--expo);
 }
 .social svg { width: 1.05rem; height: 1.05rem; fill: currentColor; }
-@media (hover: hover) { .social:hover { color: var(--ink); background: var(--bone); border-color: var(--bone); } }
+/* no accounts yet: icons are plain <span>; an <a class="social" href="…"> becomes clickable again */
+@media (hover: hover) { a.social:hover { color: var(--ink); background: var(--bone); border-color: var(--bone); } }
 .footer-social a.social::after { display: none; }
 .footer-social { gap: .75rem; }
 .social-row { gap: .75rem; }
@@ -728,6 +729,7 @@ html.lb-lock, html.lb-lock body { overflow: hidden; }
 .svc-result ul { columns: 2; column-gap: 3rem; margin: 1.6rem 0; padding-left: 1.1rem; color: rgb(236 231 221 / 78%); font-weight: 300; }
 .svc-result li { break-inside: avoid; margin-bottom: .6rem; }
 .svc-total { max-width: 60ch; font: 400 clamp(1.2rem, 1.6vw, 1.5rem)/1.35 var(--display); }
+.svc:last-child { padding-bottom: clamp(4.5rem, 12vh, 8rem); }
 .svc + .page-copy { padding-top: clamp(4rem, 10vh, 7rem); }
 
 /* ---------- Prices ---------- */
